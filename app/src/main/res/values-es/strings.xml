@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_app_name">Plantas</string>
+    <string name="close">Cerrar</string>
+    <string name="enabled">Habilitado</string>
+    <string name="disabled">Deshabilitado</string>
+    <string name="snowflake_disabled">Habilita Snowflake. Ayuda a otros a superar la censura.</string>
+    <string name="snowflake_enabled">Snowflake está Activo. Estás ayudando a superar la censura.</string>
+    <string name="snowflake_stopped">Detenido</string>
+    <string name="snowflake_starting">Comenzando…</string>
+    <string name="snowflake_looking_to_help">Buscando alguien a quien ayudar…</string>
+    <string name="snowflake_helping">Ayudando</string>
+    <plurals name="persons">
+        <item quantity="one">%d persona</item>
+        <item quantity="many">%d personas</item>
+        <item quantity="other">%d personas</item>
+    </plurals>
+    <string name="today_after_value">hoy</string>
+    <string name="snowflake_stats_connections">Conexiones</string>
+    <string name="snowflake_stats_inbound">Recibidas</string>
+    <string name="snowflake_stats_outbound">Enviadas</string>
+</resources>
