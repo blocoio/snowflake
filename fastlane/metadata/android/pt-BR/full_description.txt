@@ -1,0 +1,21 @@
+Ajude pessoas em países censurados a acessar a Internet sem restrições.
+
+O que é o Snowflake?
+
+O Snowflake permite que pessoas se conectem à rede Tor em locais onde o Tor é bloqueado, roteando sua conexão através de proxies voluntários localizados em países sem censura.
+
+Assim como as VPNs, que ajudam os usuários a contornar a censura na Internet, o Snowflake disfarça sua atividade na Internet como se você estivesse fazendo uma chamada de vídeo ou voz, tornando você menos detectável pelos censores da Internet.
+
+Como o Snowflake funciona?
+
+O Snowflake usa uma tecnologia chamada WebRTC, que é comumente empregada por softwares de videoconferência. Isso ajuda a mascarar seu uso do Tor dos censores, fazendo parecer que você está em uma chamada de áudio ou vídeo.
+
+Saiba mais em https://snowflake.torproject.org
+
+Isso é seguro para mim?
+
+Não há necessidade de se preocupar com quais sites as pessoas estão acessando através do seu app Snowflake. O endereço IP de navegação visível delas corresponderá ao nó de saída do Tor delas, não ao seu (já que você é um ponto de entrada).
+
+Posso contornar a censura usando este app?
+
+Não. Se você quiser contornar a censura, precisa baixar um app baseado em Tor, como o Tor Browser ou o Orbot, e selecionar o Snowflake nas configurações do app.
