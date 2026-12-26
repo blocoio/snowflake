@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hidden_app_name">Plantas</string>
+    <string name="close">Fechar</string>
+    <string name="enabled">Ativado</string>
+    <string name="disabled">Desativado</string>
+    <string name="snowflake_disabled">Ative o Snowflake. Ajude outras pessoas a contornar a censura.</string>
+    <string name="snowflake_enabled">O Snowflake está ativo. Você está ajudando a contornar a censura.</string>
+    <string name="snowflake_stopped">Parado</string>
+    <string name="snowflake_starting">Iniciando…</string>
+    <string name="snowflake_looking_to_help">Procurando alguém para ajudar…</string>
+    <string name="snowflake_helping">Ajudando</string>
+    <plurals name="persons">
+        <item quantity="one">%d pessoa</item>
+        <item quantity="many">%d pessoas</item>
+        <item quantity="other">%d pessoas</item>
+    </plurals>
+    <string name="today_after_value">hoje</string>
+    <string name="snowflake_stats_connections">Conexões</string>
+    <string name="snowflake_stats_inbound">Recebido</string>
+    <string name="snowflake_stats_outbound">Enviado</string>
+    <string name="battery_optimizations_text">Desative as otimizações de bateria para este app para que ele possa rodar em segundo plano com sucesso</string>
+    <string name="battery_optimizations_action">Continuar</string>
+    <string name="about">Sobre</string>
+    <string name="about_title1">O que é o Snowflake?</string>
+    <string name="about_text1">O Snowflake permite que pessoas se conectem à rede Tor em locais onde o Tor é bloqueado, roteando sua conexão através de proxies voluntários localizados em países sem censura.\n\nAssim como as VPNs, que ajudam os usuários a contornar a censura na Internet, o Snowflake disfarça sua atividade na Internet como se estivessem fazendo uma chamada de vídeo ou voz, tornando você menos detectável pelos censores da Internet.</string>
+    <string name="about_title2">Como o Snowflake funciona?</string>
+    <string name="about_text2">O Snowflake usa uma tecnologia chamada WebRTC, que é comumente empregada por softwares de videoconferência. Isso ajuda a mascarar seu uso do Tor dos censores, fazendo parecer que você está em uma chamada de áudio ou vídeo.\n\nSaiba mais em https://snowflake.torproject.org</string>
+    <string name="about_title3">Isso é seguro para mim?</string>
+    <string name="about_text3">Não há necessidade de se preocupar com quais sites as pessoas estão acessando através do seu app Snowflake. O endereço IP de navegação visível delas corresponderá ao nó de saída do Tor delas, não ao seu (já que você é um ponto de entrada).</string>
+    <string name="about_title4">Posso contornar a censura usando este app?</string>
+    <string name="about_text4">Não. Se você quiser contornar a censura, precisa baixar um app baseado em Tor, como o Tor Browser ou o Orbot, e selecionar o Snowflake nas configurações do app.</string>
+    <string name="about_title5">Quem fez este app?</string>
+    <string name="about_text5">Este app foi feito pela Bloco, um estúdio Android sediado em Portugal. Ele foi construído com base no excelente trabalho das equipes do Tor e do Guardian Project.</string>
+    <string name="settings">Configurações</string>
+    <string name="settings_background">Executar em segundo plano</string>
+    <string name="settings_background_context">Vamos pedir ao Android para iniciar o app em segundo plano</string>
+    <string name="settings_unmetered">Somente redes ilimitadas</string>
+    <string name="settings_unmetered_context">Executar somente se estiver conectado a uma rede ilimitada, como Wi-Fi</string>
+    <string name="settings_charging">Somente carregando</string>
+    <string name="settings_charging_context">Executar somente se a bateria do dispositivo estiver carregando</string>
+    <string name="settings_capacity">Quantas pessoas ajudar ao mesmo tempo</string>
+    <plurals name="settings_capacity_specific">
+        <item quantity="one">Ajude %d pessoa ao mesmo tempo</item>
+        <item quantity="many">Ajude %d pessoas ao mesmo tempo</item>
+        <item quantity="other">Ajude %d pessoas ao mesmo tempo</item>
+    </plurals>
+    <string name="settings_capacity_unlimited">Ajude um número ilimitado de pessoas</string>
+    <string name="settings_capacity_warning">As alterações só são aplicadas ao reiniciar o serviço</string>
+    <string name="notification_channel">Snowflake</string>
+    <string name="notification_text">Procurando alguém para ajudar a contornar a censura…</string>
+    <plurals name="notification_text_connected">
+        <item quantity="one">Ajudando %d pessoa a contornar a censura</item>
+        <item quantity="many">Ajudando %d pessoas a contornar a censura</item>
+        <item quantity="other">Ajudando %d pessoas a contornar a censura</item>
+    </plurals>
+    <string name="stats">Estatísticas</string>
+    <string name="stats_today">Hoje</string>
+    <string name="stats_total">Total</string>
+    <string name="quick_settings_looking">Procurando…</string>
+    <string name="quick_settings_starting">Iniciando…</string>
+    <string name="quick_settings_helping">Ajudando %d</string>
+</resources>
