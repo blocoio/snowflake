@@ -67,14 +67,14 @@ android {
 
                     reset()
                     // Specifies a list of ABIs supported by probe-engine.
-                    include("x86", "x86_64", "armeabi-v7a", "arm64-v8a")
+                    include("x86_64", "armeabi-v7a", "arm64-v8a")
                     // Specifies that you don't want to also generate a universal APK that includes all ABIs.
                     isUniversalApk = true
                 }
             }
 
             // Map for the version code that gives each ABI a value.
-            val abiCodes = mapOf("armeabi-v7a" to 1, "arm64-v8a" to 2, "x86" to 3, "x86_64" to 4)
+            val abiCodes = mapOf("armeabi-v7a" to 1, "arm64-v8a" to 2, "x86_64" to 4)
 
             androidComponents {
                 onVariants { variant ->
